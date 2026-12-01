@@ -12,14 +12,14 @@
             <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
           </mask>
           <rect x="0" y="0" width="460" height="8" fill="#ccc" rx="5"/>
-          <rect mask="url(#languages-bar)" x="0" y="0" width="322.2630867613244" height="8" fill="#3572A5"/>
-          <rect mask="url(#languages-bar)" x="322.2630867613244" y="0" width="51.99099148492577" height="8" fill="#f34b7d"/>
-          <rect mask="url(#languages-bar)" x="374.2540782462502" y="0" width="32.55019500296395" height="8" fill="#3178c6"/>
-          <rect mask="url(#languages-bar)" x="406.80427324921413" y="0" width="10.389836664089687" height="8" fill="#f1e05a"/>
-          <rect mask="url(#languages-bar)" x="417.1941099133038" y="0" width="7.684069808816511" height="8" fill="#A97BFF"/>
-          <rect mask="url(#languages-bar)" x="424.8781797221203" y="0" width="6.954542728260545" height="8" fill="#41b883"/>
-          <rect mask="url(#languages-bar)" x="431.83272245038086" y="0" width="5.909761775886602" height="8" fill="#a270ba"/>
-          <rect mask="url(#languages-bar)" x="437.74248422626744" y="0" width="3.8943374259608756" height="8" fill="#000080"/>
+          <rect mask="url(#languages-bar)" x="0" y="0" width="323.1173782606088" height="8" fill="#3572A5"/>
+          <rect mask="url(#languages-bar)" x="323.1173782606088" y="0" width="51.66852555316806" height="8" fill="#f34b7d"/>
+          <rect mask="url(#languages-bar)" x="374.7859038137769" y="0" width="32.34830754783494" height="8" fill="#3178c6"/>
+          <rect mask="url(#languages-bar)" x="407.1342113616118" y="0" width="10.325395339448521" height="8" fill="#f1e05a"/>
+          <rect mask="url(#languages-bar)" x="417.4596067010603" y="0" width="7.636410576710699" height="8" fill="#A97BFF"/>
+          <rect mask="url(#languages-bar)" x="425.096017277771" y="0" width="6.911408272910379" height="8" fill="#41b883"/>
+          <rect mask="url(#languages-bar)" x="432.00742555068143" y="0" width="5.873107409753193" height="8" fill="#a270ba"/>
+          <rect mask="url(#languages-bar)" x="437.8805329604346" y="0" width="3.8701834117600598" height="8" fill="#000080"/>
         </svg>
         <div class="row fill-width">
           <section>
@@ -31,8 +31,8 @@
                 Python
               </div>
               <small>
-                <div>3718 kB</div>
-                <div>70.06%</div>
+                <div>3751 kB</div>
+                <div>70.24%</div>
               </small>
             </div>
             <div class="field language details">
@@ -44,7 +44,7 @@
               </div>
               <small>
                 <div>375 kB</div>
-                <div>7.08%</div>
+                <div>7.03%</div>
               </small>
             </div>
             <div class="field language details">
@@ -56,7 +56,7 @@
               </div>
               <small>
                 <div>88 kB</div>
-                <div>1.67%</div>
+                <div>1.66%</div>
               </small>
             </div>
             <div class="field language details">
@@ -82,7 +82,7 @@
               </div>
               <small>
                 <div>599 kB</div>
-                <div>11.30%</div>
+                <div>11.23%</div>
               </small>
             </div>
             <div class="field language details">
@@ -94,7 +94,7 @@
               </div>
               <small>
                 <div>119 kB</div>
-                <div>2.26%</div>
+                <div>2.24%</div>
               </small>
             </div>
             <div class="field language details">
@@ -106,7 +106,7 @@
               </div>
               <small>
                 <div>80 kB</div>
-                <div>1.51%</div>
+                <div>1.50%</div>
               </small>
             </div>
             <div class="field language details">
@@ -118,7 +118,7 @@
               </div>
               <small>
                 <div>44 kB</div>
-                <div>0.85%</div>
+                <div>0.84%</div>
               </small>
             </div>
           </section>
