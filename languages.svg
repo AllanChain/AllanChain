@@ -12,14 +12,14 @@
             <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
           </mask>
           <rect x="0" y="0" width="460" height="8" fill="#ccc" rx="5"/>
-          <rect mask="url(#languages-bar)" x="0" y="0" width="323.4069474833218" height="8" fill="#3572A5"/>
-          <rect mask="url(#languages-bar)" x="323.4069474833218" y="0" width="51.05255028126289" height="8" fill="#f34b7d"/>
-          <rect mask="url(#languages-bar)" x="374.4594977645847" y="0" width="33.28144373125298" height="8" fill="#3178c6"/>
-          <rect mask="url(#languages-bar)" x="407.7409414958377" y="0" width="10.225817868255477" height="8" fill="#f1e05a"/>
-          <rect mask="url(#languages-bar)" x="417.9667593640932" y="0" width="7.545371786054123" height="8" fill="#A97BFF"/>
-          <rect mask="url(#languages-bar)" x="425.5121311501473" y="0" width="6.829012722726298" height="8" fill="#41b883"/>
-          <rect mask="url(#languages-bar)" x="432.3411438728736" y="0" width="5.803090143053212" height="8" fill="#a270ba"/>
-          <rect mask="url(#languages-bar)" x="438.14423401592677" y="0" width="3.824044350235483" height="8" fill="#000080"/>
+          <rect mask="url(#languages-bar)" x="0" y="0" width="324.38123343267006" height="8" fill="#3572A5"/>
+          <rect mask="url(#languages-bar)" x="324.38123343267006" y="0" width="50.688404510295825" height="8" fill="#f34b7d"/>
+          <rect mask="url(#languages-bar)" x="375.06963794296587" y="0" width="33.04405506174194" height="8" fill="#3178c6"/>
+          <rect mask="url(#languages-bar)" x="408.1136930047078" y="0" width="10.152879527058223" height="8" fill="#f1e05a"/>
+          <rect mask="url(#languages-bar)" x="418.26657253176603" y="0" width="7.491552433032023" height="8" fill="#A97BFF"/>
+          <rect mask="url(#languages-bar)" x="425.75812496479807" y="0" width="6.7803029895364615" height="8" fill="#41b883"/>
+          <rect mask="url(#languages-bar)" x="432.5384279543345" y="0" width="5.761698073068629" height="8" fill="#a270ba"/>
+          <rect mask="url(#languages-bar)" x="438.3001260274031" y="0" width="3.7967683459916794" height="8" fill="#000080"/>
         </svg>
         <div class="row fill-width">
           <section>
@@ -31,8 +31,8 @@
                 Python
               </div>
               <small>
-                <div>3800 kB</div>
-                <div>70.31%</div>
+                <div>3839 kB</div>
+                <div>70.52%</div>
               </small>
             </div>
             <div class="field language details">
@@ -44,7 +44,7 @@
               </div>
               <small>
                 <div>391 kB</div>
-                <div>7.24%</div>
+                <div>7.18%</div>
               </small>
             </div>
             <div class="field language details">
@@ -56,7 +56,7 @@
               </div>
               <small>
                 <div>88 kB</div>
-                <div>1.64%</div>
+                <div>1.63%</div>
               </small>
             </div>
             <div class="field language details">
@@ -68,7 +68,7 @@
               </div>
               <small>
                 <div>68 kB</div>
-                <div>1.26%</div>
+                <div>1.25%</div>
               </small>
             </div>
           </section>
@@ -82,7 +82,7 @@
               </div>
               <small>
                 <div>599 kB</div>
-                <div>11.10%</div>
+                <div>11.02%</div>
               </small>
             </div>
             <div class="field language details">
@@ -94,7 +94,7 @@
               </div>
               <small>
                 <div>120 kB</div>
-                <div>2.22%</div>
+                <div>2.21%</div>
               </small>
             </div>
             <div class="field language details">
@@ -106,7 +106,7 @@
               </div>
               <small>
                 <div>80 kB</div>
-                <div>1.48%</div>
+                <div>1.47%</div>
               </small>
             </div>
             <div class="field language details">
